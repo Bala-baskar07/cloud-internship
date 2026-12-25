@@ -1,0 +1,52 @@
+Week 2: Cloud Storage and Hosting
+Bala B | B.Tech Information Technology, Alpha College of Engineering, Chennai | YuvaIntern Cloud Computing Winter Internship
+Object storage and hard disks
+Object storage keeps each file as an object with its data, descriptive metadata and a unique key, inside a container called a bucket. It is accessed over the internet through web requests and can grow to a very large size, with copies kept for safety. A hard disk stores data in blocks, is attached to one computer and is organised by a file system. A disk suits operating systems and frequently edited files. Object storage suits photos, videos, backups and website files that many users need. Examples are Amazon S3, Azure Blob Storage and Google Cloud Storage.
+Hosting a one-page website on GitHub Pages
+I built a single HTML page introducing myself and published it with GitHub Pages, a free service for static websites. The steps were:
+Created a public repository on GitHub.
+Uploaded the file index.html to the main branch.
+Opened Settings, then Pages, chose "Deploy from a branch", selected main and the root folder, and saved.
+Waited a few minutes and opened the published link.
+Live website link: [paste your https://username.github.io/repository link]
+Screenshot / link to add
+[GitHub Pages settings screen showing the site is live]
+
+
+Screenshot / link to add
+[The website open in a browser]
+
+Uploading and sharing files on Google Drive
+I uploaded five files to a Google Drive folder and shared one of them with view-only access.
+No.
+File
+Access
+1
+Resume.pdf
+Private
+2
+Week1_Cloud_Basics.docx
+Anyone with the link: Viewer
+3
+index.html
+Private
+4
+diagram.png
+Private
+5
+notes.txt
+Private
+
+
+Screenshot / link to add
+[Drive folder showing all five files]
+
+
+Screenshot / link to add
+[Share window showing General access: Anyone with the link, Viewer]
+
+View-only link: [paste link]
+Why I chose these settings
+I shared only the Week 1 report because it contains nothing private. "Viewer" lets people read the file but not change or delete it. The other files stay restricted to my account, especially the resume, which has personal details. This follows the principle of least privilege: give only the access that is needed. A shared link can be forwarded, so for sensitive files it is safer to share with specific email addresses, and to remove access when it is no longer required.
+What I learned
+Static websites can be hosted free without managing a server, and cloud storage makes sharing easy, but access settings must be checked carefully before sending a link.
