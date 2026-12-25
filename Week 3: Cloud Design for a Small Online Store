@@ -1,0 +1,39 @@
+Week 3: Cloud Design for a Small Online Store
+Bala B | B.Tech Information Technology, Alpha College of Engineering, Chennai | YuvaIntern Cloud Computing Winter Internship
+Scenario
+A small online store receives about 1,000 visitors a day. Traffic is modest on average but rises in the evening and during festival sales. The design aims to be simple, affordable, available and safe against data loss. It uses AWS in the Mumbai region so that it is close to Indian customers.
+Architecture diagram
+
+A customer request reaches the load balancer, which sends it to a web server. The server reads product and order data from the database and product images from file storage. The database and files are backed up.
+Services and reasons
+Part
+AWS service
+Why
+Users
+Browser or phone over HTTPS
+Encrypts data between customer and store
+Load balancer
+Application Load Balancer
+Spreads requests and skips unhealthy servers
+Web server
+EC2 with Auto Scaling
+Adds or removes servers as traffic changes
+Database
+Amazon RDS for MySQL
+Managed patching and backups for orders and products
+File storage
+Amazon S3
+Durable, low-cost storage for product images
+Backups
+AWS Backup
+Schedules backups and keeps them for a set period
+
+Auto scaling, load balancing and backups
+Auto scaling adds servers when demand rises and removes them when it falls, so the store stays fast during a sale without paying for idle machines all year. Load balancing shares incoming requests among healthy servers, so no single server is overloaded and one failure does not take the store down. It needs at least two servers in different availability zones for this protection. Backups are saved copies of the database and files. If data is deleted by mistake, corrupted or attacked, the store can restore an earlier copy and continue trading. Backups should be tested by restoring them from time to time.
+Security and reliability
+Only the load balancer is open to the public; the database accepts connections only from the web servers.
+Turn on multi-factor authentication for the AWS account and give each person only the access needed.
+Keep daily database backups for seven days and turn on versioning for the S3 bucket.
+Set an alarm for high CPU use and server errors.
+Limitations
+A single database instance is cheaper but can cause downtime if it fails. As the business grows, a Multi-AZ database and a content delivery network such as Amazon CloudFront would improve availability and speed.
